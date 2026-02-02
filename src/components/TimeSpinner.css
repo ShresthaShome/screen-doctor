@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light dark;
+}
+
+.timebox {
+  display: flex;
+  align-items: center;
+  width: 210px;
+  border: 1px solid light-dark(#ccc, #555);
+  background: light-dark(#fff, #000);
+  color: light-dark(#111, #ddd);
+}
+
+.display {
+  flex: 1;
+  justify-content: center;
+  padding: 4px 6px;
+  font-family: monospace;
+  font-size: 14px;
+  user-select: none;
+}
+
+.display span {
+  padding: 2px 4px;
+  cursor: pointer;
+}
+
+.display .sel {
+  background: #7dabd9;
+  color: white;
+}
+
+.arrows {
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid light-dark(#ccc, #555);
+}
+
+.arrows button {
+  width: 22px;
+  height: 16px;
+  background: light-dark(#fff, #111);
+  color: light-dark(#111, #ddd);
+  border: none;
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.arrows button:hover {
+  background: light-dark(#e0e0e0, #222);
+}

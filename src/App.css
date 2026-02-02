@@ -1,0 +1,161 @@
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+  font-family:
+    Segoe UI,
+    sans-serif;
+}
+
+body {
+  margin: 0;
+  background: light-dark(#f9f8f8, #0b0b0b);
+}
+
+.window {
+  width: 720px;
+  background: light-dark(#f9f8f8, #0b0b0b);
+  color: light-dark(#111, #fff);
+}
+
+.content {
+  padding: 14px;
+}
+
+.top-text {
+  display: flex;
+  width: 100%;
+  justify-content: space-evenly;
+  padding-inline: 0px;
+  gap: 20px;
+  text-align: left;
+}
+
+.info {
+  color: #6200ff;
+  font-size: 13px;
+  width: 47%;
+}
+
+.support {
+  color: green;
+  font-size: 13px;
+  max-width: 300px;
+  width: 50%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.panel {
+  border: 1px solid light-dark(#ccc, #333);
+  padding: 12px;
+  background: light-dark(
+    radial-gradient(#111, #000),
+    radial-gradient(#222, #000)
+  );
+}
+
+.flash {
+  grid-row: span 2;
+}
+
+.flash > button {
+  width: 150px;
+}
+
+.timer > * {
+  margin-bottom: 8px;
+}
+
+.timer > input {
+  width: 210px;
+  margin-left: -95px;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.start-btn {
+  background: darkred;
+  color: white;
+  border: 2px solid #aaa;
+  padding: 8px 30px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.row > select,
+.row > input {
+  width: 165px;
+}
+
+input,
+select {
+  background: light-dark(#ffffff, #000000);
+  color: light-dark(#111111, #ddd);
+  border: 1px solid light-dark(#ccc, #555);
+  padding: 4px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  cursor: pointer;
+}
+
+option > span {
+  cursor: pointer;
+}
+
+.remaining,
+.elapsed {
+  margin-top: 8px;
+  font-size: 14px;
+  color: light-dark(#444, #aaa);
+  text-align: right;
+  width: 65%;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 14px;
+}
+
+.footer button {
+  background: light-dark(#ffffff, #111);
+  border: 1px solid light-dark(#999, #666);
+  color: light-dark(#111, #ddd);
+  padding: 6px 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+  transition: all 0.1s ease-in-out;
+}
+
+button:active {
+  background: #ff4d4d;
+  color: white;
+  animation: pulse-glow 1.5s infinite;
+}
