@@ -1,8 +1,18 @@
 # Screen Doctor 🟩🟥🟦 - v1.0.0
 
-<img src="./logo.png" width="256" alt="Screen Doctor Logo" style="display: block; margin: auto; margin-bottom: 30px;" />
 
 Screen Doctor is a desktop application built with **Tauri + React** to help revive dead or stuck pixels on LCD/LED screens. This app is also intended to exercise and make sure no more dead pixels and lines happen in future. The app creates a customizable flashing pixel canvas that stimulates unresponsive screen pixels safely and efficiently.
+
+---
+
+## Gallery
+
+<img src="./logo.png" width="256" alt="Screen Doctor Logo" style="display: block; margin: auto; margin-bottom: 30px;" />
+
+<div style="display: flex; flex-direction: row; gap: 5px; background-color: black;">
+  <img src="https://media.licdn.com/dms/image/v2/D5622AQEjidHHB3_E5w/feedshare-shrink_2048_1536/B56Zwfqq4wIQAk-/0/1770057805541?e=1771459200&v=beta&t=IVpEIH6fPKlNabm7sCEYPs18Yy5BsnsvECUUrcLQwkE" alt="Screen Doctor Settings Window" style="width: 70%;" />
+  <img src="https://media.licdn.com/dms/image/v2/D5622AQH-wb-0Hrfwbw/feedshare-shrink_2048_1536/B56ZwfqrheIQAk-/0/1770057808177?e=1771459200&v=beta&t=dVa3_BT9QvmqPMUvX6Tio8TI5wYC5Bxr71WIAtbyneU" alt="Screen Doctor Healing Canvas" style="width: 25%;" />
+</div>
 
 ---
 
